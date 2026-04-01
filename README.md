@@ -17,7 +17,7 @@ Objectifs principaux :
 - Node.js 20+
 - npm 10+
 - MongoDB (local, conteneur, ou distant)
-- Docker (optionnel, pour exécution conteneurisée)
+- Docker pour exécution conteneurisée
 
 ### Variables d'environnement
 
