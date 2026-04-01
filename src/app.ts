@@ -6,7 +6,7 @@ import routes from './routes/index.js';
 import authRoutes from './routes/auth.routes.js';
 import { errorHandler } from './middlewares/error.middleware.js';
 import helmet from "helmet";
-import { createApiLimiter } from "./middlewares/security.middleware";
+import { createApiLimiter } from './middlewares/security.middleware.js';
 import { authenticate } from './middlewares/auth.middleware.js';
 
 

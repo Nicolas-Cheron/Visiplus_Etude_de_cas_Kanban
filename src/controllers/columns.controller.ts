@@ -1,6 +1,6 @@
 import { NextFunction, Response } from 'express';
 import { AuthRequest } from '../middlewares/auth.middleware.js';
-import { Column } from '../models/Column';
+import { Column } from '../models/Column.js';
 import { logger } from '../config/logger.js';
 
 /**

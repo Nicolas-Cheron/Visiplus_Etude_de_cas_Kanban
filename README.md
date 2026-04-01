@@ -124,7 +124,7 @@ src/
 
 ## Auteurs
 
-- Nicolas (projet EDC3)
+- Nicolas CHERON
 
 ## Version
 
